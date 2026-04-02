@@ -1,0 +1,29 @@
+.container {
+    position: relative;
+    width: 300px;
+    height: 800px;
+}
+
+.ballon {
+    position: absolute;
+    transform-origin: center;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    animation: Fly 5s linear infinite;
+    animation-play-state: paused;
+}
+
+.container:hover .ballon {
+    animation-play-state: running;
+}
+
+@keyframes Fly {
+    0% {
+        transform: translateX(-50%) translateY(0) scale(1);
+    }
+    100% {
+        transform: translateX(-50%) translateY(-800px) scale(0.5);
+    }
+}
